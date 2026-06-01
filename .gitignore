@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+results/
+frames/
+*.avi
+*.mp4
+*.png
+!docs/*.png
