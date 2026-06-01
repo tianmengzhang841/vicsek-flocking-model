@@ -4,7 +4,7 @@ A Python implementation of the **Vicsek model** for collective motion, extended 
 
 > **Author:** Tianmeng Zhang  
 > **Affiliation:** Technion – Israel Institute of Technology, MSc Materials Science & Engineering  
-> **Course project** | June 2026
+> **Course project** | August 2024
 
 ---
 
